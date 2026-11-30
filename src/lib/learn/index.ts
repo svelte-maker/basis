@@ -1,4 +1,5 @@
 import { capitalBudgeting, timeValueOfMoney } from "./lessons/foundations";
+import { homeLoanPrepayment } from "./lessons/homeLoan";
 import { depreciationInventory, ratioAnalysis, threeStatements, workingCapital } from "./lessons/accounting";
 import { costOfCapital, dcfValuation, dividendDiscount, freeCashFlow, multiplesEv } from "./lessons/valuation";
 import { excelForFinance, modellingPrinciples } from "./lessons/modelling";
@@ -30,7 +31,7 @@ export const LESSONS: Lesson[] = [
   excelForFinance, modellingPrinciples,
   ipoFpo,
   mergers, leveragedBuyouts,
-  bonds, optionsForwards, portfolioRisk, creditAnalysis,
+  bonds, optionsForwards, portfolioRisk, creditAnalysis, homeLoanPrepayment,
 ];
 
 const bySlug = new Map(LESSONS.map((l) => [l.slug, l]));
