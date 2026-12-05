@@ -41,7 +41,7 @@ This Community Manager run is kept short. It holds drafts only, for Svelte to po
 
 ## 2. Problem of the week: Gordon growth share price
 
-**Problem:** `/problems/gordon-growth-price` (Easy, Valuation). It isn't in any contest on the calendar and it isn't on [#48](https://github.com/svelte-maker/basis/issues/48)'s list. As the desk asked, it stays off the four Basis #5 topics (bank capital, loans, dividend recaps, fund waterfalls).
+**Problem:** `/problems/gordon-growth-price` (Easy, Valuation). It isn't in any upcoming contest (it was in Valuation Month: Terminal Velocity on 18 Nov, which has passed), and it isn't on [#48](https://github.com/svelte-maker/basis/issues/48)'s list. As the desk asked, it stays off the four Basis #5 topics (bank capital, loans, dividend recaps, fund waterfalls).
 
 > 🧮 *Problem of the week:* Gordon growth share price (Easy, Valuation)
 >
