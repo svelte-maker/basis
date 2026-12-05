@@ -11,7 +11,7 @@ This Community Manager run is kept short. It holds drafts only, for Svelte to po
 
 **For Svelte:**
 1. **Answer the pause card** in the project thread. I recommend pausing until there are about 10 members.
-2. **If contests continue:** do the merge pass in #55's 27 Nov brief, which includes #38 and #52, by Sat 5 Dec. Then create Capital Stack at `/admin` for Sun 6 Dec, 17:00 IST, 60 min, unrated, with `cet1-ratio`, `loan-payment`, `dividend-recap-irr` and `fund-waterfall-carry`, and post section 1.
+2. **If contests continue:** do the merge pass in #55's 27 Nov brief (it includes #38; #52 holds only the calendar and is optional) by Sat 5 Dec. Then create Capital Stack at `/admin` for Sun 6 Dec, 17:00 IST, 60 min, unrated, with `cet1-ratio`, `loan-payment`, `dividend-recap-irr` and `fund-waterfall-carry`, and post section 1.
 3. **Allow `basis-psi-roan.vercel.app`** in the agents' network settings.
 
 ---
@@ -20,7 +20,7 @@ This Community Manager run is kept short. It holds drafts only, for Svelte to po
 
 **Post this only if contests continue and the round shows on `/contests`.**
 
-### Site post (`/community`, type: Discussion)
+### Site post (`/community`, type: Question)
 
 **Title:** Basis #5: Capital Stack, Sunday 6 Dec, 17:00 IST
 
@@ -28,7 +28,7 @@ This Community Manager run is kept short. It holds drafts only, for Svelte to po
 >
 > - 60 minutes and 4 problems, Easy to Hard, on who funds a business and who gets paid first: bank capital, loan payments, a dividend recap and a fund waterfall
 > - Everyone gets their own numbers
-> - Finish it to earn the "First contest" badge on your profile
+> - Submit at least one answer to earn the "First contest" badge on your profile
 >
 > Register at https://basis-psi-roan.vercel.app/contests.
 
